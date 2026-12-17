@@ -1,11 +1,11 @@
 {
-    "generated_at": "2026-12-17T06:37:25.825887",
-    "total_scanned": 293,
-    "total_live": 219,
+    "generated_at": "2026-12-17T13:46:28.275830",
+    "total_scanned": 295,
+    "total_live": 226,
     "breakdown": {
         "hy2": 1,
-        "ss": 22,
-        "vless": 178,
+        "ss": 23,
+        "vless": 184,
         "vmess": 18
     }
 }
